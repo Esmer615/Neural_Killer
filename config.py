@@ -13,7 +13,6 @@ INTRO_VIDEO_PATH = os.path.join(BASE_DIR, "入场动画.mp4")
 # API 配置（优先读取环境变量）
 API_KEY = (
     os.environ.get("API_KEY")
-    or "sk-f2e357b79e544be08d5538ed63d6ff24"
 )
 BASE_URL = "https://api.deepseek.com"
 MODEL_NAME = "deepseek-chat"
